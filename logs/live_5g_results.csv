@@ -1,0 +1,75 @@
+Time,Upload,Download,Packets,Status,Confidence,Traffic,Quality,Fault,Abnormal,Throughput,PacketRate,UplinkRatio,5GCondition
+12:59:35,6601,1816,34,Normal,95.94,Moderate,Good,No Fault,Possible,2798,11,3.63,Degraded Performance
+12:59:29,56931,29663,393,Normal,91.77,High,Good,No Fault,Possible,28836,130,1.92,Degraded Performance
+12:59:24,6972,1912,27,Normal,94.96,Moderate,Good,No Fault,No,2963,9,3.64,Degraded Performance
+12:59:18,7057,2011,25,Normal,95.0,Moderate,Good,No Fault,No,3022,8,3.51,Degraded Performance
+12:59:13,6194,1142,18,Suspicious,94.13,Low,Unbalanced,No Fault,No,2435,5,5.42,Uplink Dominant (Imbalance)
+12:59:07,6117,1097,17,Suspicious,94.79,Low,Unbalanced,No Fault,No,2401,5,5.57,Uplink Dominant (Imbalance)
+12:59:02,13021,2962,44,Suspicious,98.48,Moderate,Good,No Fault,Possible,5329,14,4.39,Degraded Performance
+12:58:56,29760,20618,402,Suspicious,92.27,High,Good,No Fault,Possible,16817,134,1.44,Degraded Performance
+12:58:51,32914,29880,415,Suspicious,91.4,High,Good,No Fault,Possible,20951,138,1.1,Degraded Performance
+12:58:45,27327,29706,439,Normal,91.72,High,Good,No Fault,Possible,19011,146,0.92,Degraded Performance
+12:58:40,1319,1028,15,Normal,90.49,Low,Good,No Fault,No,780,4,1.28,Degraded Performance
+12:58:34,6293,1510,24,Suspicious,94.05,Moderate,Good,No Fault,No,2596,7,4.16,Degraded Performance
+12:58:29,4734,5803,30,Suspicious,95.97,Moderate,Good,No Fault,Possible,3498,9,0.82,Degraded Performance
+12:58:23,6279,1419,21,Anomaly,94.86,Moderate,Good,No Fault,No,2565,6,4.42,Degraded Performance
+12:58:18,6366,2201,36,Anomaly,96.76,Moderate,Good,No Fault,Possible,2857,12,2.89,Degraded Performance
+12:58:12,6308,4734,26,Anomaly,96.4,Moderate,Good,No Fault,Possible,3660,8,1.33,Degraded Performance
+12:58:06,14662,3622442,2647,Anomaly,88.93,High,Good,No Fault,Yes,1213050,882,0.0,High Performance (5G Ideal)
+12:58:00,9961,2708133,1978,Anomaly,89.93,High,Good,No Fault,Yes,890395,647,0.0,Moderate Performance
+12:57:54,13422,4039463,2908,Suspicious,88.93,High,Good,No Fault,Yes,1351628,969,0.0,High Performance (5G Ideal)
+12:57:48,5092,2009603,1432,Suspicious,89.89,High,Good,No Fault,Yes,663597,471,0.0,Moderate Performance
+12:57:42,5629,8634,44,Suspicious,98.25,Moderate,Good,No Fault,Possible,4737,14,0.65,Degraded Performance
+12:57:36,19929,16935,74,Anomaly,98.92,Moderate,Good,No Fault,Possible,12258,24,1.18,Degraded Performance
+12:57:30,12282,4887,90,Anomaly,98.74,Moderate,Good,No Fault,Possible,5708,29,2.51,Degraded Performance
+12:57:23,1997999,127294,1819,Anomaly,86.96,High,Unbalanced,No Fault,Yes,709521,607,15.7,Moderate Performance
+12:57:17,2284263,222227,2159,Anomaly,87.01,High,Unbalanced,No Fault,Yes,835449,719,10.28,Moderate Performance
+12:57:12,3795353,28096,3255,Anomaly,87.92,High,Unbalanced,No Fault,Yes,1276468,1086,135.08,High Performance (5G Ideal)
+12:57:06,3921619,118784,3458,Anomaly,87.01,High,Unbalanced,No Fault,Yes,1350815,1156,33.01,High Performance (5G Ideal)
+12:57:00,3598508,23588,3098,Anomaly,88.06,High,Unbalanced,No Fault,Yes,1207203,1032,152.55,High Performance (5G Ideal)
+12:56:55,1824693,1448372,2783,Anomaly,84.68,High,Good,No Fault,Yes,1088241,925,1.26,High Performance (5G Ideal)
+12:56:49,3625100,62692,3205,Anomaly,87.68,High,Unbalanced,No Fault,Yes,1232300,1070,57.82,High Performance (5G Ideal)
+12:56:43,4105786,42711,3579,Anomaly,87.59,High,Unbalanced,No Fault,Yes,1371514,1183,96.13,High Performance (5G Ideal)
+12:56:38,4018861,51252,3549,Anomaly,87.64,High,Unbalanced,No Fault,Yes,1360928,1186,78.41,High Performance (5G Ideal)
+12:56:32,4262723,26148,3663,Anomaly,87.87,High,Unbalanced,No Fault,Yes,1434230,1224,163.02,High Performance (5G Ideal)
+12:56:27,4428895,31315,3856,Anomaly,87.92,High,Unbalanced,No Fault,Yes,1486742,1285,141.43,High Performance (5G Ideal)
+12:56:21,3890175,24158,3344,Anomaly,88.06,High,Unbalanced,No Fault,Yes,1308221,1117,161.02,High Performance (5G Ideal)
+12:56:16,3940529,21819,3349,Anomaly,88.25,High,Unbalanced,No Fault,Yes,1324246,1119,180.59,High Performance (5G Ideal)
+12:56:10,2568386,655727,2753,Anomaly,85.58,High,Good,No Fault,Yes,1074387,917,3.92,High Performance (5G Ideal)
+12:56:04,3303091,31038,2860,Anomaly,87.96,High,Unbalanced,No Fault,Yes,1111810,953,106.42,High Performance (5G Ideal)
+12:55:59,106438,103412,420,Anomaly,89.84,High,Good,No Fault,Yes,70168,140,1.03,Degraded Performance
+12:55:53,23487,143283,323,Anomaly,91.83,High,Good,No Fault,Possible,55665,107,0.16,Degraded Performance
+12:55:47,38028,1507867,1484,Anomaly,87.54,High,Good,No Fault,Yes,516484,495,0.03,Moderate Performance
+12:55:42,27600,2429995,2094,Anomaly,88.36,High,Good,No Fault,Yes,822053,700,0.01,Moderate Performance
+12:55:36,16400,2663214,2280,Anomaly,88.83,High,Good,No Fault,Yes,896144,762,0.01,Moderate Performance
+12:55:30,18673,2826872,2437,Anomaly,88.69,High,Good,No Fault,Yes,947070,811,0.01,Moderate Performance
+12:55:24,20573,2548813,2193,Anomaly,88.97,High,Good,No Fault,Yes,859353,733,0.01,Moderate Performance
+12:55:19,16282,2910894,2482,Anomaly,88.88,High,Good,No Fault,Yes,977591,828,0.01,Moderate Performance
+12:55:13,22911,2772840,2416,Anomaly,88.55,High,Good,No Fault,Yes,930610,804,0.01,Moderate Performance
+12:55:07,18496,2765946,2363,Anomaly,88.69,High,Good,No Fault,Yes,923618,783,0.01,Moderate Performance
+12:55:01,27661,2717511,2421,Anomaly,87.83,High,Good,No Fault,Yes,913843,805,0.01,Moderate Performance
+12:54:56,19302,2527229,2212,Anomaly,88.64,High,Good,No Fault,Yes,839943,729,0.01,Moderate Performance
+12:54:50,25469,4560798,3891,Anomaly,87.64,High,Good,No Fault,Yes,1527667,1296,0.01,High Performance (5G Ideal)
+12:54:44,18315,25274,87,Suspicious,98.46,Moderate,Good,No Fault,Possible,14558,29,0.72,Degraded Performance
+12:54:39,13659,1176046,1030,Suspicious,89.91,High,Good,No Fault,Yes,394568,341,0.01,Degraded Performance
+12:54:33,8947,1192,22,Suspicious,94.26,Moderate,Unbalanced,No Fault,No,3330,7,7.5,Uplink Dominant (Imbalance)
+12:54:27,6196,1331,17,Suspicious,95.49,Low,Good,No Fault,Possible,2501,5,4.65,Degraded Performance
+12:54:22,7167,2080,30,Suspicious,95.78,Moderate,Good,No Fault,Possible,3072,9,3.44,Degraded Performance
+12:54:16,17046,3130,53,Suspicious,99.33,Moderate,Unbalanced,No Fault,Possible,6704,17,5.44,Uplink Dominant (Imbalance)
+12:54:10,55771,1606052,1588,Anomaly,87.3,High,Good,No Fault,Yes,535120,511,0.03,Moderate Performance
+12:54:05,25267,8190,96,Suspicious,98.34,Moderate,Good,No Fault,Possible,11093,31,3.08,Degraded Performance
+12:53:59,24278,2639325,2317,Suspicious,88.21,High,Good,No Fault,Yes,884157,769,0.01,Moderate Performance
+12:53:54,21923,3361,50,Suspicious,99.41,Moderate,Unbalanced,No Fault,Possible,8263,16,6.52,Uplink Dominant (Imbalance)
+12:53:48,49875,2125265,1999,Suspicious,87.11,High,Good,No Fault,Yes,713996,656,0.02,Moderate Performance
+12:53:42,19339,197650,278,Suspicious,91.9,High,Good,No Fault,Possible,70382,90,0.1,Degraded Performance
+12:53:36,9904,1663,31,Normal,95.25,Moderate,Unbalanced,No Fault,Possible,3773,10,5.95,Uplink Dominant (Imbalance)
+12:53:30,26243,9845,76,Normal,98.99,Moderate,Good,No Fault,Possible,12001,25,2.67,Degraded Performance
+12:53:25,6419,1605,28,Normal,93.88,Moderate,Good,No Fault,No,2624,9,4.0,Degraded Performance
+12:53:19,6162,1239,20,Normal,94.55,Moderate,Good,No Fault,No,2456,6,4.97,Degraded Performance
+12:53:14,1116,1022,13,Suspicious,92.36,Low,Good,No Fault,No,709,4,1.09,Degraded Performance
+12:53:08,9126,2257,33,Suspicious,96.3,Moderate,Good,No Fault,Possible,3768,10,4.04,Degraded Performance
+12:53:03,6436,1752,29,Suspicious,94.97,Moderate,Good,No Fault,No,2719,9,3.67,Degraded Performance
+12:52:57,19765,13577,119,Suspicious,97.52,High,Good,No Fault,Possible,10813,38,1.46,Degraded Performance
+12:52:52,8505,1908,28,Suspicious,95.02,Moderate,Good,No Fault,Possible,3474,9,4.46,Degraded Performance
+12:52:44,15528,7395,78,Suspicious,99.45,Moderate,Good,No Fault,Possible,7642,26,2.1,Degraded Performance
+12:52:39,1282,819,15,Normal,89.9,Low,Good,No Fault,No,697,4,1.56,Degraded Performance
